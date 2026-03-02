@@ -1,0 +1,100 @@
+{
+  "clientes": [
+    {
+      "id": "1",
+      "nome": "Fazenda Boa Vista",
+      "cidade": "Muriaé"
+    },
+    {
+      "id": "2",
+      "nome": "Sítio do Cedro",
+      "cidade": "Miraí"
+    },
+    {
+      "id": "1303",
+      "nome": "fazenda teste",
+      "cidade": "Muriaé"
+    },
+    {
+      "id": "9c6d",
+      "nome": "sdfsdf",
+      "cidade": "sfsdfsdfsdf"
+    },
+    {
+      "id": "7858",
+      "nome": "sdfdsfdsf",
+      "cidade": "sdfsdfsdfsd"
+    },
+    {
+      "id": "78bf",
+      "nome": "reinaldo",
+      "cidade": "teste"
+    },
+    {
+      "id": "b431",
+      "nome": "xxxxxxxxxx",
+      "cidade": "xxxxxxxxxxxxx"
+    },
+    {
+      "id": "22eb",
+      "nome": "Yasmim Amaro",
+      "cidade": "Minas Gerais"
+    },
+    {
+      "id": "acc3",
+      "nome": "Yasmim Amaro",
+      "cidade": "Muriaé"
+    },
+    {
+      "id": "662e",
+      "nome": "Rafael",
+      "cidade": "Muriaé"
+    },
+    {
+      "id": "d6e8",
+      "nome": "Rafael",
+      "cidade": "Muriaé"
+    }
+  ],
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Fertilizante NPK 10-10-10",
+      "preco": 150,
+      "estoque": 50
+    },
+    {
+      "id": "2",
+      "nome": "Semente de Milho (Saco 20kg)",
+      "preco": 420,
+      "estoque": 15
+    }
+  ],
+  "vendas": [
+    {
+      "id": "1",
+      "clienteNome": "Fazenda Boa Vista",
+      "produtoNome": "Fertilizante NPK",
+      "quantidade": 10,
+      "valorTotal": 1500
+    }
+  ],
+  "fornecedor": [
+    {
+      "id": "1",
+      "nome": "AgroDistribuidora",
+      "cidade": "Muriaé"
+    },
+    {
+      "id": "2",
+      "nome": "Sementes do Vale",
+      "cidade": "Miraí"
+    },
+    {
+      "id": "3",
+      "nome": "Fertilizantes do Sul",
+      "cidade": "Juiz de Fora"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
